@@ -1,0 +1,21 @@
+[project]
+name = "python-template-mvp"
+version = "0.1.0"
+description = "Template tests"
+authors = [
+    {name = "anlobaton"}
+]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[standard] (>=0.117.1,<0.118.0)",
+    "tortoise-orm (>=0.25.1,<0.26.0)",
+    "aiomysql (>=0.2.0,<0.3.0)",
+    "pydantic (>=2.11.9,<3.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
